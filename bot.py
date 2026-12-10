@@ -3,7 +3,7 @@ import json
 import os
 import re
 
-TOKEN = '9195946330:AAGLsJhTlVjmOpqLba3TNpGs_dL7sH-I0D4'
+TOKEN = 'token'
 ADMIN_ID = 5648543527  # O'z Telegram ID raqamingizni yozing
 
 bot = telebot.TeleBot(TOKEN)
